@@ -1,1 +1,2 @@
-Welcome to the real-time-game-quiz-4bhif-StephenGothe wiki!
+Crazy Chess: FAILURE!
+New Game: ...
